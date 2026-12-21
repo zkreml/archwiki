@@ -1,0 +1,100 @@
+# Arch Linux CZ – komunitní dokumentace
+# Hugo + Hextra (https://imfing.github.io/hextra/)
+
+baseURL: "https://wiki.example.cz/"   # ZMĚNIT na skutečnou doménu
+title: "Arch Linux CZ"
+theme: hextra                         # téma je v themes/hextra (git submodule)
+
+# Čeština jako výchozí jazyk. Další jazyk = přidat položku do `languages`.
+defaultContentLanguage: cs
+languages:
+  cs:
+    label: Čeština
+    locale: cs-CZ
+    weight: 1
+
+enableRobotsTXT: true
+enableGitInfo: true          # datum poslední úpravy z Gitu
+
+# Nepoužíváme štítky ani kategorie -> negenerovat prázdné stránky
+disableKinds:
+  - taxonomy
+  - term
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: false          # žádné syrové HTML v obsahu
+  highlight:
+    noClasses: false         # zvýraznění syntaxe přes CSS tématu (světlý i tmavý režim)
+
+menu:
+  main:
+    - identifier: docs
+      name: Dokumentace
+      pageRef: /docs
+      weight: 1
+    - identifier: prispet
+      name: Jak přispět
+      pageRef: /docs/jak-prispet
+      weight: 2
+    - name: Hledat
+      weight: 3
+      params:
+        type: search
+    - name: Gitea
+      weight: 4
+      url: "https://gitea.example.cz/archlinux-cz/dokumentace"   # ZMĚNIT
+    - name: Vzhled
+      weight: 5
+      params:
+        type: theme-toggle
+
+  sidebar:
+    - name: Odkazy
+      params:
+        type: separator
+      weight: 1
+    - name: "ArchWiki ↗"
+      url: "https://wiki.archlinux.org/"
+      weight: 2
+    - name: "Arch Linux ↗"
+      url: "https://archlinux.org/"
+      weight: 3
+
+params:
+  description: "Komunitní dokumentace Arch Linux CZ – návody, tipy a postupy v češtině."
+
+  navbar:
+    displayTitle: true
+    displayLogo: false
+
+  page:
+    width: normal
+
+  theme:
+    default: system          # podle systému, uživatel může přepnout
+    displayToggle: true
+
+  footer:
+    enable: true
+    displayCopyright: true
+    displayPoweredBy: false
+
+  displayUpdatedDate: true
+  dateFormat: "2. 1. 2006"
+
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+      tokenize: forward
+      # FlexSearch je přímo v repozitáři -> sestavení nepotřebuje CDN
+      js: "js/vendor/flexsearch.bundle.min.js"
+
+  editURL:
+    enable: true
+    base: "https://gitea.example.cz/archlinux-cz/dokumentace/_edit/main/content"   # ZMĚNIT
+
+  externalLinkDecoration: true

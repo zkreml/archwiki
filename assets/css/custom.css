@@ -1,0 +1,21 @@
+/* Arch Linux CZ – vlastní úpravy vzhledu Hextra
+ * Primární barva = Arch modrá #1793d1 ≈ hsl(200 80% 45%)
+ */
+:root {
+  --primary-hue: 200deg;
+  --primary-saturation: 80%;
+  --primary-lightness: 45%;
+}
+
+/* Inline kód o něco výraznější, ať se příkazy v textu neztratí */
+.content code:not(.code-block code) {
+  font-weight: 500;
+}
+
+/* Bez animací pro uživatele, kteří o ně nestojí */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

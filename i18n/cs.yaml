@@ -1,0 +1,10 @@
+# Přepisuje vybrané texty z themes/hextra/i18n/cs.yaml
+editThisPage: "Upravit tuto stránku v Gitea →"
+copyright: "Obsah je k dispozici pod licencí [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs). Komunita Arch Linux CZ."
+
+# Nadpisy upozornění (> [!NOTE] atd.) – v tématu zatím nejsou přeložené
+note: "Poznámka"
+tip: "Tip"
+important: "Důležité"
+warning: "Upozornění"
+caution: "Pozor"

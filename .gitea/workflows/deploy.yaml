@@ -1,0 +1,57 @@
+# Gitea Actions: sestavení webu a nasazení na server přes rsync/SSH
+#
+# Potřebné tajné hodnoty (Nastavení repozitáře -> Actions -> Secrets):
+#   DEPLOY_HOST        – adresa serveru, např. wiki.example.cz
+#   DEPLOY_USER        – uživatel pro nasazení, např. deploy
+#   DEPLOY_SSH_KEY     – privátní SSH klíč (ed25519) bez hesla
+#   DEPLOY_KNOWN_HOSTS – výstup `ssh-keyscan -t ed25519 wiki.example.cz`
+name: Sestavení a nasazení
+
+on:
+  push:
+    branches: [main]
+  pull_request:          # u PR jen sestavit = kontrola, že nic není rozbité
+  workflow_dispatch:
+
+env:
+  HUGO_VERSION: "0.172.4"
+  DEPLOY_PATH: "/var/www/archlinux-cz/"
+
+jobs:
+  build-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stažení repozitáře
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive   # téma Hextra
+          fetch-depth: 0          # celá historie kvůli datu poslední úpravy
+
+      - name: Instalace Hugo
+        run: |
+          base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          file="hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          cd /tmp
+          curl -fsSLO "${base}/${file}"
+          curl -fsSLO "${base}/hugo_${HUGO_VERSION}_checksums.txt"
+          grep " ${file}\$" "hugo_${HUGO_VERSION}_checksums.txt" | sha256sum -c -
+          mkdir -p "$HOME/bin"
+          tar -xzf "${file}" -C "$HOME/bin" hugo
+          "$HOME/bin/hugo" version
+
+      - name: Sestavení
+        env:
+          HUGO_ENVIRONMENT: production
+        run: |
+          "$HOME/bin/hugo" --gc --minify
+
+      - name: Nasazení na server
+        if: github.event_name != 'pull_request'
+        run: |
+          command -v rsync >/dev/null || (apt-get update && apt-get install -y rsync openssh-client)
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "${{ secrets.DEPLOY_SSH_KEY }}" > ~/.ssh/id_ed25519
+          printf '%s\n' "${{ secrets.DEPLOY_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/id_ed25519
+          rsync -rlz --delete --checksum public/ \
+            "${{ secrets.DEPLOY_USER }}@${{ secrets.DEPLOY_HOST }}:${DEPLOY_PATH}"
