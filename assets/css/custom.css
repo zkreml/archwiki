@@ -1,15 +1,126 @@
-/* Arch Linux CZ – vlastní úpravy vzhledu Hextra
- * Primární barva = Arch modrá #1793d1 ≈ hsl(200 80% 45%)
+/* Arch Linux CZ – vzhled inspirovaný ArchWiki
+ * Jen CSS nad tématem Hextra, šablony tématu se nemění.
+ * Tmavý režim: Hextra dává třídu .dark na <html>.
  */
+
 :root {
+  /* Arch modrá #1793d1 ≈ hsl(200 80% 45%) */
   --primary-hue: 200deg;
   --primary-saturation: 80%;
   --primary-lightness: 45%;
+
+  --acz-bar: #333;           /* horní lišta jako na archlinux.org */
+  --acz-bar-text: #fff;
+  --acz-link: #0771a6;
+  --acz-border: #a2a9b1;
+  --acz-code-bg: #ebf1f5;
+  --acz-code-border: #bcd;
+  --acz-th-bg: #eaecf0;
+  --acz-heading-font: "Linux Libertine", "Georgia", "Times", serif;
+}
+html.dark {
+  --acz-bar: #1a1a1a;
+  --acz-link: #5ab3e6;
+  --acz-border: #444;
+  --acz-code-bg: #1c2329;
+  --acz-code-border: #33414d;
+  --acz-th-bg: #222;
 }
 
-/* Inline kód o něco výraznější, ať se příkazy v textu neztratí */
-.content code:not(.code-block code) {
-  font-weight: 500;
+/* --- Horní lišta ------------------------------------------------------- */
+.hextra-nav-container-blur {
+  background: var(--acz-bar) !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+.hextra-nav-container nav,
+.hextra-nav-container nav a,
+.hextra-nav-container nav button {
+  color: var(--acz-bar-text);
+}
+.hextra-nav-container nav a:hover {
+  color: #1793d1;
+}
+.hextra-nav-container nav a span,
+.hextra-nav-container nav a {
+  font-weight: 600;
+}
+
+/* --- Obsah -------------------------------------------------------------- */
+.content a:not(.hextra-card) {
+  color: var(--acz-link);
+  text-decoration: none;
+}
+.content a:not(.hextra-card):hover {
+  text-decoration: underline;
+}
+
+.content h1,
+.content h2,
+main#content > h1 {
+  font-family: var(--acz-heading-font);
+  font-weight: 400;
+  letter-spacing: 0;
+  border-bottom: 1px solid var(--acz-border);
+  padding-bottom: 0.15em;
+}
+.content h1,
+main#content > h1 {
+  font-size: 2rem;
+  width: 100%;
+  text-align: left;
+}
+.content h2 { font-size: 1.6rem; margin-top: 2rem; }
+.content h3 { font-size: 1.2rem; font-weight: 700; }
+
+/* --- Bloky kódu: světle modrý podklad, rámeček, žádné zaoblení ---------- */
+.content pre,
+.hextra-code-block pre {
+  background: var(--acz-code-bg) !important;
+  border: 1px solid var(--acz-code-border);
+  border-radius: 0 !important;
+}
+.hextra-code-filename {
+  border-radius: 0 !important;
+  border: 1px solid var(--acz-code-border);
+  border-bottom: 0;
+}
+.content code:not(.code-block code):not(pre code) {
+  background: var(--acz-code-bg);
+  border-radius: 0;
+}
+
+/* --- Tabulky jako „wikitable“ ------------------------------------------ */
+.content table {
+  border-collapse: collapse;
+}
+.content table th,
+.content table td {
+  border: 1px solid var(--acz-border) !important;
+  padding: 0.3em 0.6em;
+}
+.content table th {
+  background: var(--acz-th-bg) !important;
+}
+.content table tr {
+  background: transparent !important;
+}
+
+/* --- Poznámky a varování: hranaté boxy s barevným pruhem vlevo ---------- */
+.hextra-alert {
+  border-radius: 0 !important;
+  border-width: 1px 1px 1px 4px !important;
+}
+
+/* --- Karty, menu, obsah stránky ---------------------------------------- */
+.hextra-card {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+.hextra-sidebar-container a,
+.hextra-toc a {
+  border-radius: 0 !important;
 }
 
 /* Bez animací pro uživatele, kteří o ně nestojí */

@@ -1,21 +1,34 @@
 ---
-title: "Komunitní dokumentace Arch Linux CZ"
+title: "Vítej na Arch Linux CZ wiki"
 toc: false
 ---
 
-Návody, tipy a postupy v češtině. Pro začátečníky i pokročilé. Píše je komunita, upravit je může každý přes Git.
+Komunitní dokumentace Arch Linuxu v češtině. Návody píší a opravují členové komunity přes [Git a Gitea]({{< relref "docs/jak-prispet" >}}). Každou stránku můžeš upravit odkazem **Upravit tuto stránku v Gitea** dole na stránce.
 
-{{< cards cols="2" >}}
-  {{< card link="docs/arch-linux" title="Arch Linux" icon="terminal" subtitle="Instalace, pacman, AUR, ovladače, síť, zvuk, zálohování." >}}
-  {{< card link="docs/software" title="Software" icon="desktop-computer" subtitle="Terminálové nástroje, editory, prohlížeče a další aplikace." >}}
-  {{< card link="docs/servery" title="Správa serverů" icon="server" subtitle="Ubuntu a Debian, SSH, systemd, firewall, Nginx, Docker." >}}
-  {{< card link="docs/navody" title="Návody a tipy" icon="light-bulb" subtitle="Řešení problémů, užitečné příkazy a tipy od komunity." >}}
-{{< /cards >}}
+> [!NOTE]
+> Hledáš něco konkrétního? Zkus hledání nahoře (`Ctrl` + `K`).
 
-## Začínáš?
+## Začínáme
 
 1. [Instalace Arch Linuxu]({{< relref "docs/arch-linux/instalace" >}})
 2. [První nastavení systému]({{< relref "docs/arch-linux/prvni-nastaveni" >}})
 3. [Pacman a správa balíčků]({{< relref "docs/arch-linux/pacman" >}})
+4. [AUR a yay]({{< relref "docs/arch-linux/aur-a-yay" >}})
 
-Chceš pomoct? Přečti si, [jak přispět]({{< relref "docs/jak-prispet" >}}).
+## Kategorie
+
+| Arch Linux | Software | Správa serverů | Návody a tipy |
+| :-- | :-- | :-- | :-- |
+| [Instalace]({{< relref "docs/arch-linux/instalace" >}}) | [Užitečné aplikace]({{< relref "docs/software/uzitecne-aplikace" >}}) | [Ubuntu a Debian]({{< relref "docs/servery/ubuntu-a-debian" >}}) | [Praktické návody]({{< relref "docs/navody/prakticke-navody" >}}) |
+| [Pacman]({{< relref "docs/arch-linux/pacman" >}}) | [Terminálové nástroje]({{< relref "docs/software/terminalove-nastroje" >}}) | [SSH]({{< relref "docs/servery/ssh" >}}) | [Řešení problémů]({{< relref "docs/navody/reseni-problemu" >}}) |
+| [Jádro a ovladače]({{< relref "docs/arch-linux/jadro-a-ovladace" >}}) | [Grafické aplikace]({{< relref "docs/software/graficke-aplikace" >}}) | [Systemd]({{< relref "docs/servery/systemd" >}}) | [Užitečné příkazy]({{< relref "docs/navody/uzitecne-prikazy" >}}) |
+| [Grafická prostředí]({{< relref "docs/arch-linux/graficka-prostredi" >}}) | [Správci souborů]({{< relref "docs/software/spravci-souboru" >}}) | [Firewall]({{< relref "docs/servery/firewall" >}}) | [Tipy od komunity]({{< relref "docs/navody/tipy-komunity" >}}) |
+| [Síť a internet]({{< relref "docs/arch-linux/sit" >}}) | [Textové editory]({{< relref "docs/software/textove-editory" >}}) | [Nginx]({{< relref "docs/servery/nginx" >}}) | |
+| [Zvuk]({{< relref "docs/arch-linux/zvuk" >}}) | [Prohlížeče]({{< relref "docs/software/prohlizece" >}}) | [Docker]({{< relref "docs/servery/docker" >}}) | |
+| [Zabezpečení]({{< relref "docs/arch-linux/zabezpeceni" >}}) | | [Zálohování serveru]({{< relref "docs/servery/zalohovani" >}}) | |
+| [Zálohování]({{< relref "docs/arch-linux/zalohovani" >}}) | | [Monitoring]({{< relref "docs/servery/monitoring" >}}) | |
+
+## Přispívání
+
+- [Jak přispět]({{< relref "docs/jak-prispet" >}}) – pravidla psaní, šablona návodu, obrázky.
+- Chyby a návrhy hlas v issue na Gitea.
