@@ -12,8 +12,8 @@ hugo version          # musí být >= 0.146.0
 ### Stažení a spuštění
 
 ```bash
-git clone --recurse-submodules https://gitea.example.cz/archlinux-cz/dokumentace.git
-cd dokumentace
+git clone --recurse-submodules https://git.oscloud.cz/ArchlinuxCz/archwiki.git
+cd archwiki
 hugo server --buildDrafts
 ```
 

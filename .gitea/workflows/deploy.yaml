@@ -1,10 +1,10 @@
 # Gitea Actions: sestavení webu a nasazení na server přes rsync/SSH
 #
 # Potřebné tajné hodnoty (Nastavení repozitáře -> Actions -> Secrets):
-#   DEPLOY_HOST        – adresa serveru, např. wiki.example.cz
+#   DEPLOY_HOST        – adresa serveru, např. wiki.arch-linux.cz
 #   DEPLOY_USER        – uživatel pro nasazení, např. deploy
 #   DEPLOY_SSH_KEY     – privátní SSH klíč (ed25519) bez hesla
-#   DEPLOY_KNOWN_HOSTS – výstup `ssh-keyscan -t ed25519 wiki.example.cz`
+#   DEPLOY_KNOWN_HOSTS – výstup `ssh-keyscan -t ed25519 wiki.arch-linux.cz`
 name: Sestavení a nasazení
 
 on:

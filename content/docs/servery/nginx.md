@@ -44,7 +44,7 @@ echo "Funguje" | sudo tee /srv/http/muj-web/index.html
 server {
     listen 80;
     listen [::]:80;
-    server_name web.example.cz;
+    server_name web.example.com;
 
     root /srv/http/muj-web;
     index index.html;
@@ -73,7 +73,7 @@ Aplikace běží na `127.0.0.1:3000` a Nginx ji zpřístupní na doméně:
 server {
     listen 80;
     listen [::]:80;
-    server_name app.example.cz;
+    server_name app.example.com;
 
     location / {
         proxy_pass http://127.0.0.1:3000;
@@ -97,7 +97,7 @@ Pro aplikace s WebSockety (chaty, živé aktualizace) přidej do `location`:
 
 ```bash
 sudo pacman -S certbot certbot-nginx
-sudo certbot --nginx -d web.example.cz
+sudo certbot --nginx -d web.example.com
 ```
 
 Certbot upraví konfiguraci webu a přidá certifikát.

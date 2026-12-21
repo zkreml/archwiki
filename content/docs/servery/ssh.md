@@ -72,7 +72,7 @@ Aby sis nemusel pamatovat adresy a porty. Na svém počítači:
 
 ```text {filename="~/.ssh/config"}
 Host muj-server
-    HostName server.example.cz
+    HostName server.example.com
     User uzivatel
     Port 22
     IdentityFile ~/.ssh/id_ed25519

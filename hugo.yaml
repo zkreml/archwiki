@@ -1,7 +1,7 @@
 # Arch Linux CZ – komunitní dokumentace
 # Hugo + Hextra (https://imfing.github.io/hextra/)
 
-baseURL: "https://wiki.example.cz/"   # ZMĚNIT na skutečnou doménu
+baseURL: "https://wiki.arch-linux.cz/"
 title: "Arch Linux CZ"
 theme: hextra                         # téma je v themes/hextra (git submodule)
 
@@ -44,7 +44,7 @@ menu:
         type: search
     - name: Gitea
       weight: 4
-      url: "https://gitea.example.cz/archlinux-cz/dokumentace"   # ZMĚNIT
+      url: "https://git.oscloud.cz/ArchlinuxCz/archwiki"
     - name: Vzhled
       weight: 5
       params:
@@ -101,6 +101,6 @@ params:
 
   editURL:
     enable: true
-    base: "https://gitea.example.cz/archlinux-cz/dokumentace/_edit/main/content"   # ZMĚNIT
+    base: "https://git.oscloud.cz/ArchlinuxCz/archwiki/_edit/main/content"
 
   externalLinkDecoration: true

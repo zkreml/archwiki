@@ -14,8 +14,8 @@ Dokumentace je obyčejný Git repozitář s Markdown soubory. Každý návod je 
 ## Nový návod
 
 ```bash
-git clone --recurse-submodules https://gitea.example.cz/archlinux-cz/dokumentace.git
-cd dokumentace
+git clone --recurse-submodules https://git.oscloud.cz/ArchlinuxCz/archwiki.git
+cd archwiki
 git switch -c novy-navod
 hugo new content docs/arch-linux/muj-navod.md
 hugo server --buildDrafts
