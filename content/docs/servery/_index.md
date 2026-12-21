@@ -3,10 +3,10 @@ title: "Správa serverů"
 weight: 3
 ---
 
-Provoz serverů na Ubuntu a Debianu.
+Provoz serveru na Arch Linuxu: vzdálený přístup, služby, firewall, web, kontejnery, zálohy a dohled.
 
 {{< cards >}}
-  {{< card link="ubuntu-a-debian" title="Ubuntu a Debian" >}}
+  {{< card link="arch-na-serveru" title="Arch Linux na serveru" >}}
   {{< card link="ssh" title="SSH" >}}
   {{< card link="systemd" title="Systemd" >}}
   {{< card link="firewall" title="Firewall" >}}

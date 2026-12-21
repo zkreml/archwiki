@@ -19,7 +19,7 @@ Komunitní dokumentace Arch Linuxu v češtině. Návody píší a opravují čl
 
 | Arch Linux | Software | Správa serverů | Návody a tipy |
 | :-- | :-- | :-- | :-- |
-| [Instalace]({{< relref "docs/arch-linux/instalace" >}}) | [Užitečné aplikace]({{< relref "docs/software/uzitecne-aplikace" >}}) | [Ubuntu a Debian]({{< relref "docs/servery/ubuntu-a-debian" >}}) | [Praktické návody]({{< relref "docs/navody/prakticke-navody" >}}) |
+| [Instalace]({{< relref "docs/arch-linux/instalace" >}}) | [Užitečné aplikace]({{< relref "docs/software/uzitecne-aplikace" >}}) | [Arch na serveru]({{< relref "docs/servery/arch-na-serveru" >}}) | [Praktické návody]({{< relref "docs/navody/prakticke-navody" >}}) |
 | [Pacman]({{< relref "docs/arch-linux/pacman" >}}) | [Terminálové nástroje]({{< relref "docs/software/terminalove-nastroje" >}}) | [SSH]({{< relref "docs/servery/ssh" >}}) | [Řešení problémů]({{< relref "docs/navody/reseni-problemu" >}}) |
 | [Jádro a ovladače]({{< relref "docs/arch-linux/jadro-a-ovladace" >}}) | [Grafické aplikace]({{< relref "docs/software/graficke-aplikace" >}}) | [Systemd]({{< relref "docs/servery/systemd" >}}) | [Užitečné příkazy]({{< relref "docs/navody/uzitecne-prikazy" >}}) |
 | [Grafická prostředí]({{< relref "docs/arch-linux/graficka-prostredi" >}}) | [Správci souborů]({{< relref "docs/software/spravci-souboru" >}}) | [Firewall]({{< relref "docs/servery/firewall" >}}) | [Tipy od komunity]({{< relref "docs/navody/tipy-komunity" >}}) |

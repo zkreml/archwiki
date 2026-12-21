@@ -11,15 +11,16 @@ Pacman je správce balíčků Arch Linuxu. Instaluje, aktualizuje a odebírá pr
 
 ## Rychlý přehled
 
-| Co chceš udělat | Arch Linux | Ubuntu / Debian |
-| :-- | :-- | :-- |
-| Aktualizovat celý systém | `sudo pacman -Syu` | `sudo apt update && sudo apt upgrade` |
-| Nainstalovat balíček | `sudo pacman -S balicek` | `sudo apt install balicek` |
-| Odebrat balíček i nepotřebné závislosti | `sudo pacman -Rs balicek` | `sudo apt remove balicek && sudo apt autoremove` |
-| Hledat v repozitářích | `pacman -Ss slovo` | `apt search slovo` |
-| Informace o balíčku | `pacman -Si balicek` | `apt show balicek` |
-| Soubory nainstalovaného balíčku | `pacman -Ql balicek` | `dpkg -L balicek` |
-| Komu patří soubor | `pacman -Qo /cesta/k/souboru` | `dpkg -S /cesta/k/souboru` |
+| Co chceš udělat | Příkaz |
+| :-- | :-- |
+| Aktualizovat celý systém | `sudo pacman -Syu` |
+| Nainstalovat balíček | `sudo pacman -S balicek` |
+| Odebrat balíček i nepotřebné závislosti | `sudo pacman -Rs balicek` |
+| Hledat v repozitářích | `pacman -Ss slovo` |
+| Hledat v nainstalovaných | `pacman -Qs slovo` |
+| Informace o balíčku | `pacman -Si balicek` |
+| Soubory nainstalovaného balíčku | `pacman -Ql balicek` |
+| Komu patří soubor | `pacman -Qo /cesta/k/souboru` |
 
 ## Aktualizace systému
 

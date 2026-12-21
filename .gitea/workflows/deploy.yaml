@@ -15,7 +15,7 @@ on:
 
 env:
   HUGO_VERSION: "0.172.4"
-  DEPLOY_PATH: "/var/www/archlinux-cz/"
+  DEPLOY_PATH: "/srv/http/archlinux-cz/"
 
 jobs:
   build-deploy:

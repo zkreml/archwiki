@@ -21,4 +21,4 @@ Vítej v komunitní dokumentaci Arch Linux CZ. Návody píší a opravují člen
 {{< /cards >}}
 
 > [!NOTE]
-> Hlavní systém v návodech je Arch Linux. Kde to dává smysl, je uveden i postup pro Ubuntu a Debian.
+> Všechny návody jsou pro Arch Linux. Příkazy ověřujeme v oficiální dokumentaci a v manuálových stránkách.

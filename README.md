@@ -4,22 +4,9 @@ Statický web z Markdownu. Generátor [Hugo](https://gohugo.io/), téma [Hextra]
 
 ## Lokální spuštění
 
-### Arch Linux
-
 ```bash
 sudo pacman -S hugo git
 hugo version          # musí být >= 0.146.0
-```
-
-### Ubuntu / Debian
-
-Verze v repozitářích bývá starší, než Hextra potřebuje. Použij oficiální `.deb` z GitHubu:
-
-```bash
-HUGO_VERSION=0.172.4
-wget https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb
-sudo apt install ./hugo_extended_${HUGO_VERSION}_linux-amd64.deb
-hugo version
 ```
 
 ### Stažení a spuštění
@@ -65,7 +52,7 @@ Hotový web je ve složce `public/`. Stačí ho nahrát na libovolný webserver.
 │   ├── css/custom.css        # barvy a drobné úpravy vzhledu
 │   └── js/vendor/            # FlexSearch (hledání) – bez CDN
 ├── i18n/cs.yaml              # české texty rozhraní
-├── static/                   # soubory 1:1 (favicon, obrázky pro celý web)
+├── static/                   # favicony, logo (static/images/logo.svg)
 ├── themes/hextra/            # téma (git submodule, needitovat)
 ├── deploy/nginx.conf         # vzorová konfigurace Nginx
 └── .gitea/workflows/deploy.yaml
