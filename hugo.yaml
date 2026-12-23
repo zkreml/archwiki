@@ -45,6 +45,9 @@ menu:
     - name: Forgejo
       weight: 4
       url: "https://git.oscloud.cz/ArchlinuxCz/archwiki"
+    - name: "Hostováno na OSCloud"
+      weight: 4
+      url: "https://oscloud.cz/"
     - name: Vzhled
       weight: 5
       params:

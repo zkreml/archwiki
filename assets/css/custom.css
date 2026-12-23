@@ -130,3 +130,15 @@ main#content > h1 {
     animation: none !important;
   }
 }
+
+/* Odkaz „Hostováno na OSCloud“ v horní liště */
+.hextra-nav-container nav a[href="https://oscloud.cz/"]::before {
+  content: "";
+  width: 32px;
+  height: 18px;
+  flex: none;
+  background: url("/images/oscloud.png") center / contain no-repeat;
+}
+@media (max-width: 1023px) {
+  .hextra-nav-container nav a[href="https://oscloud.cz/"] span { display: none; }
+}
