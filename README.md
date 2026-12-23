@@ -76,3 +76,7 @@ Při aktualizaci Huga změň i `HUGO_VERSION` v `.gitea/workflows/deploy.yaml`.
 ## Přispívání
 
 Viz stránka [Jak přispět](content/docs/jak-prispet.md).
+
+## Provoz a podpora
+
+Wiki běží na [OSCloud](https://oscloud.cz/). Pokud ti pomáhá, můžeš [podpořit OSCloud darem](https://oscloud.cz/cenik#podpora).

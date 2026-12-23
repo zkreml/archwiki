@@ -32,3 +32,7 @@ Komunitní dokumentace Arch Linuxu v češtině. Návody píší a opravují čl
 
 - [Jak přispět]({{< relref "docs/jak-prispet" >}}) – pravidla psaní, šablona návodu, obrázky.
 - Chyby a návrhy hlas v issue na Forgejo.
+
+## Provoz a podpora
+
+Wiki běží na [OSCloud](https://oscloud.cz/). Pokud ti pomáhá, můžeš [podpořit OSCloud darem](https://oscloud.cz/cenik#podpora).

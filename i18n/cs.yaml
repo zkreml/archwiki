@@ -1,6 +1,6 @@
 # Přepisuje vybrané texty z themes/hextra/i18n/cs.yaml
 editThisPage: "Upravit tuto stránku ve Forgejo →"
-copyright: "Obsah: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs), komunita Arch Linux CZ. Arch Linux™ a logo Arch Linuxu jsou ochranné známky projektu Arch Linux. Tento web je komunitní a není oficiální součástí projektu Arch Linux."
+copyright: "Obsah: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.cs), komunita Arch Linux CZ. Arch Linux™ a logo Arch Linuxu jsou ochranné známky projektu Arch Linux. Tento web je komunitní a není oficiální součástí projektu Arch Linux. Běží na [OSCloud](https://oscloud.cz/), který můžeš [podpořit darem](https://oscloud.cz/cenik#podpora)."
 
 # Nadpisy upozornění (> [!NOTE] atd.) – v tématu zatím nejsou přeložené
 note: "Poznámka"
