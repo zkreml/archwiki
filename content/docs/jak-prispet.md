@@ -7,7 +7,7 @@ Dokumentace je obyčejný Git repozitář s Markdown soubory. Každý návod je 
 
 ## Malá oprava přímo v prohlížeči
 
-1. Na stránce klikni dole na **Upravit tuto stránku v Gitea**.
+1. Na stránce klikni dole na **Upravit tuto stránku ve Forgejo**.
 2. Oprav text.
 3. Ulož změnu do nové větve a otevři pull request.
 

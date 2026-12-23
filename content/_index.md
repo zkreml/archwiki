@@ -3,7 +3,7 @@ title: "Vítej na Arch Linux CZ wiki"
 toc: false
 ---
 
-Komunitní dokumentace Arch Linuxu v češtině. Návody píší a opravují členové komunity přes [Git a Gitea]({{< relref "docs/jak-prispet" >}}). Každou stránku můžeš upravit odkazem **Upravit tuto stránku v Gitea** dole na stránce.
+Komunitní dokumentace Arch Linuxu v češtině. Návody píší a opravují členové komunity přes [Git a Forgejo]({{< relref "docs/jak-prispet" >}}). Každou stránku můžeš upravit odkazem **Upravit tuto stránku ve Forgejo** dole na stránce.
 
 > [!NOTE]
 > Hledáš něco konkrétního? Zkus hledání nahoře (`Ctrl` + `K`).
@@ -31,4 +31,4 @@ Komunitní dokumentace Arch Linuxu v češtině. Návody píší a opravují čl
 ## Přispívání
 
 - [Jak přispět]({{< relref "docs/jak-prispet" >}}) – pravidla psaní, šablona návodu, obrázky.
-- Chyby a návrhy hlas v issue na Gitea.
+- Chyby a návrhy hlas v issue na Forgejo.

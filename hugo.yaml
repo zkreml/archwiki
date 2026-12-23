@@ -42,7 +42,7 @@ menu:
       weight: 3
       params:
         type: search
-    - name: Gitea
+    - name: Forgejo
       weight: 4
       url: "https://git.oscloud.cz/ArchlinuxCz/archwiki"
     - name: Vzhled
