@@ -36,7 +36,7 @@ html.dark {
 }
 .hextra-nav-container nav,
 .hextra-nav-container nav a,
-.hextra-nav-container nav button {
+.hextra-nav-container nav button:not([role^="menuitem"]) {
   color: var(--acz-bar-text);
 }
 .hextra-nav-container nav a:hover {
